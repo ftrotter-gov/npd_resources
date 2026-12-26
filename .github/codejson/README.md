@@ -1,21 +1,21 @@
-## Generating code.json using cookiecutter
+# Updating code.json
 
-Follow the instructions below to generate your repository's `code.json` file using cookiecutter:
+[code.json](../../code.json) describes this resource index. The project name, repository, owner, and descriptions are set in [cookiecutter.json](cookiecutter.json).
 
-0. _Prerequisites_
-  - python
-  - [cookiecutter](https://github.com/cookiecutter/cookiecutter)
+## Regenerate the metadata
 
-1. In `cookiecutter.json`, please fill in the values for the following fields:
-  - `project_name`
-  - `project_repo_name`
-  - `project_org`
+Use Python 3 and [Cookiecutter](https://github.com/cookiecutter/cookiecutter) in a temporary copy of the repository with its Git history. The bundled hook overwrites the root `code.json` and removes `.github/codejson` in the copy where it runs.
 
-2. In the `.github` directory, run the following command:
-```
+From the temporary copy's `.github` directory, run the following command.
+
+```sh
 cookiecutter . --directory=codejson
 ```
 
-3. Enter information about the repository. This metadata will be stored in the `code.json` file.
+Review the generated file and copy only `code.json` back to your working tree. Keep the template for future updates.
 
-4. `code.json` is successfully generated in repository!
+## Review the generated fields
+
+- Use the repository's actual GitHub owner for links and `repositoryHost`. The [CMS schema](https://github.com/DSACMS/gov-codejson/blob/main/schemas/cms/schema-2.1.0.json) lists CMS organization accounts and does not currently include `github.com/ftrotter-gov`.
+- The generator estimates `laborHours` with [scc](https://github.com/boyter/scc). For this index, exclude the CMS template files under `.github/`, the generated `code.json`, documentation, license, and linter configuration. That leaves no application source files, so the software estimate is zero. It does not measure time spent writing or reviewing documentation.
+- Use verified counts for `reuseFrequency`. Omit the clone count when GitHub traffic data is unavailable.

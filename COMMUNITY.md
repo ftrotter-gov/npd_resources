@@ -1,13 +1,15 @@
-# COMMUNITY.md
-
-{{ cookiecutter.project_repo_name }} is supported by a dedicated team of individuals fulfilling various roles to ensure its success, security, and alignment with government standards and agency goals.
+# National Provider Directory Resources community
 
 ## Project Members
 
-<!-- TODO: Who are the points of contact in your project who are responsible/accountable for the project? This can often be an engineering or design manager or leader, who may or may not be the primary maintainers of the project.
+| Role | Name | Affiliation |
+| :--- | :--- | :--- |
+| Initial maintainer | [Fred Trotter](https://github.com/ftrotter-gov) | CMS |
 
-Roles to include, but not limited to: Project Owner, Technical Lead, Developers/Contributors, Community Manager, Security Team, Policy Advisor, Contracting Officer's Representative, Compliance Officer, Procurement Officer -->
+## Community guidelines
 
-| Role   | Name    | Affiliation    |
-| :----- | :------ | :------------- |
-| {role} | {names} | {affiliations} |
+Anyone can [suggest a resource or report a broken link](https://github.com/ftrotter-gov/npd_resources/issues/new). Tell us what you were trying to do and where you expected to find the answer. See [How to contribute](CONTRIBUTING.md) for examples.
+
+For a correction to a directory listing, use the feedback option on the [National Provider Directory](https://directory.cms.gov/). For an issue with a linked tool, contact that project's maintainers.
+
+Keep discussions focused on the resource. Leave patient information and credentials out of issues and pull requests. Follow the [security reporting instructions](SECURITY.md) for vulnerabilities.

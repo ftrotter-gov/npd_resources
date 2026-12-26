@@ -1,0 +1,76 @@
+{
+  "name": "National Provider Directory Resources",
+  "description": "An index of standards, tools, tutorials, and documentation for people who use or build on the National Provider Directory (NPD).",
+  "longDescription": "This index helps people find resources for the CMS National Provider Directory (NPD). It links to provider search, bulk data downloads, API documentation, code sets, standards, HL7 implementation guides, testing tools, and tutorials. Each entry explains when to use the resource. The index identifies proposals and lists independent projects separately so readers can distinguish them from CMS NPD services.",
+  "status": "Development",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "CC0-1.0",
+        "URL": "https://github.com/ftrotter-gov/npd_resources/blob/main/LICENSE"
+      }
+    ],
+    "usageType": [
+      "openSource"
+    ]
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/ftrotter-gov/npd_resources",
+  "repositoryHost": "github.com/ftrotter-gov",
+  "repositoryVisibility": "public",
+  "vcs": "git",
+  "laborHours": 0.0,
+  "reuseFrequency": {
+    "forks": 0
+  },
+  "platforms": [
+    "web"
+  ],
+  "categories": [
+    "healthcare",
+    "knowledge-management"
+  ],
+  "softwareType": "standalone/other",
+  "languages": [
+    "Markdown",
+    "JSON"
+  ],
+  "maintenance": "internal",
+  "contractNumber": [],
+  "SBOM": "https://github.com/ftrotter-gov/npd_resources/network/dependencies",
+  "date": {
+    "created": "2026-12-24T02:00:39Z",
+    "lastModified": "2026-12-24T02:08:58Z",
+    "metadataLastUpdated": "2026-12-24T02:08:58Z"
+  },
+  "tags": [
+    "dsacms-tier0",
+    "National Provider Directory",
+    "NPD",
+    "HL7",
+    "FHIR"
+  ],
+  "contact": {
+    "email": "opensource@cms.hhs.gov",
+    "name": "CMS Open Source Program Office"
+  },
+  "feedbackMechanism": "https://github.com/ftrotter-gov/npd_resources/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "website",
+  "userInput": false,
+  "fismaLevel": "low",
+  "group": "CMS/OHTP",
+  "projects": [
+    "National Provider Directory"
+  ],
+  "systems": [],
+  "subsetInHealthcare": [
+    "operational"
+  ],
+  "userType": [
+    "providers",
+    "government"
+  ],
+  "maturityModelTier": 0
+}

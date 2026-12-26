@@ -1,98 +1,96 @@
-# {{ cookiecutter.project_name }}
+# National Provider Directory Resources
 
-{{ cookiecutter.project_description }}
+An index of standards, tools, tutorials, and documentation for people who use or build on the National Provider Directory (NPD).
 
 ## About the Project
 
-**{project_statement}**
+The Centers for Medicare & Medicaid Services (CMS) publishes the [National Provider Directory](https://directory.cms.gov/). Use this index to find a provider, query the directory, or check the data you download. It also tracks the code sets and standards the NPD plans to follow.
 
-<!---
-### Project Vision
-**{project vision}** -->
+The NPD developer documentation describes what the live API supports. We label proposals and list independent projects separately.
 
-<!--
-### Project Mission
-**{project mission}** -->
+## Documentation Index
 
-<!--
-### Agency Mission
-TODO: Good to include since this is an agency-led project -->
+[Browse the full resource index](resources.md) for the repository table, data sources, testing tools, and December 2026 NPD Connectathon references.
 
-<!--
-### Team Mission
-TODO: Good to include since this is an agency-led project -->
+### NPD resources
 
-<!--
-## Core Team
+| What do you need to do? | Where to start |
+| --- | --- |
+| Look up one provider or organization by name or NPI | [Search the directory](https://directory.cms.gov/search) |
+| Query the directory from an application | [NPD FHIR API developer documentation](https://directory.cms.gov/developers) |
+| Analyze the full dataset | [NPD bulk downloads](https://directory.cms.gov/downloads) |
 
-A list of core team members responsible for the code and documentation in this repository can be found in [COMMUNITY.md](COMMUNITY.md).
--->
+### Project documentation
 
-<!--
-## Repository Structure
+- [CMS Payer Endpoint Seed](https://github.com/ftrotter-gov/CMSPayerEndpointSeed) explains how payer files connect health plans to their endpoints.
+- The [NPD Endpoint Feedback API proposal](https://github.com/ftrotter-gov/NPD_EndpointFeedbackAPI) describes how to report what happened when you tried to use a directory endpoint.
 
-TODO: Including the repository structure helps viewers quickly understand the project layout. Using the "tree -d" command can be a helpful way to generate this information, but, be sure to update it as the project evolves and changes over time.
+### Code sets and standards
 
-**{list directories and descriptions}**
+- [NUCC Health Care Provider Taxonomy Code Set](https://taxonomy.nucc.org/) lists the codes for provider types and specialties.
+- The [payer endpoint type list](https://github.com/ftrotter-gov/npd_endpoint_types/blob/main/endpoint_types.json) pairs each code with a description and a link to the relevant implementation guide.
+- [Federated Payer Identifier specification](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/FederatedPayerIdentifierSpecification.md) describes a proposed way to identify the same payer across systems.
 
-TODO: Add a 'table of contents" for your documentation. Tier 0/1 projects with simple README.md files without many sections may or may not need this, but it is still extremely helpful to provide "bookmark" or "anchor" links to specific sections of your file to be referenced in tickets, docs, or other communication channels.
+### HL7 resources
 
-**{list of .md at top directory and descriptions}**
+- [National Directory of Healthcare Providers & Services (NDH), STU2 ballot](https://build.fhir.org/ig/HL7/fhir-us-ndh/en/index.html) covers directory profiles and search parameters. HL7 labels this continuous build `2.0.0-ballot`.
+- [FHIR R4 search](https://hl7.org/fhir/R4/search.html) explains how to construct queries and interpret search results.
+- [FHIR R4 Endpoint](https://hl7.org/fhir/R4/endpoint.html) defines the fields that describe how to connect to a service.
 
--->
+### Testing tools
 
-<!---
-## Local Development
+- [NPD Data Expectations](https://github.com/ftrotter-gov/npd_data_expectations) checks directory data for problems such as duplicate NPIs or missing practitioner names.
+- [HL7 FHIR Validator](https://validator.fhir.org/) checks a sample resource against a FHIR version and selected profiles.
 
- TODO - with example below:
-This project is monorepo with several apps. Please see the [api](./api/README.md) and [frontend](./frontend/README.md) READMEs for information on spinning up those projects locally. Also see the project [documentation](./documentation) for more info.
--->
+### Tutorials
 
-<!--
-## Coding Style and Linters
+- [Run the CMS Payer Endpoint Seed tools](https://github.com/ftrotter-gov/CMSPayerEndpointSeed/blob/main/RunSeed.md) to regenerate payer files, validate them, and review the reports.
+- [Generate a Federated Payer Identifier](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/GeneratingFederatedPayerIdentifiers.md) from an existing payer identifier using the prototype's worked example.
 
-TODO - Add the repo's linting and code style guidelines
+### Related projects outside the CMS NPD program
 
-Each application has its own linting and testing guidelines. Lint and code tests are run on each commit, so linters and tests should be run locally before committing.
- -->
+- [Lantern](https://healthit.gov/interoperability/investments/lantern-project/) monitors the availability of public FHIR endpoints and tracks the capabilities they advertise.
+- [Inferno on HealthIT.gov](https://inferno.healthit.gov/) offers FHIR conformance tests for a range of implementation guides.
 
-<!---
-## Branching Model
+## Maintaining the index
 
-TODO - with example below:
-This project follows [trunk-based development](https://trunkbaseddevelopment.com/), which means:
+| Goal | What it means for the index |
+| --- | --- |
+| Project vision | A reader can trace a code in a directory record to its definition, find the specification, and choose a test. |
+| Project mission | Give readers a direct link and explain which question each resource answers. |
+| Agency mission | Support the [CMS Health Technology Ecosystem](https://www.cms.gov/initiatives/health-technology-ecosystem/overview) by helping developers connect healthcare systems. |
+| Team mission | Keep links current and distinguish live services from proposals and independent projects. |
 
-* Make small changes in [short-lived feature branches](https://trunkbaseddevelopment.com/short-lived-feature-branches/) and merge to `main` frequently.
-* Be open to submitting multiple small pull requests for a single ticket (i.e. reference the same ticket across multiple pull requests).
-* Treat each change you merge to `main` as immediately deployable to production. Do not merge changes that depend on subsequent changes you plan to make, even if you plan to make those changes shortly.
-* Ticket any unfinished or partially finished work.
-* Tests should be written for changes introduced, and adhere to the text percentage threshold determined by the project.
+### Community
 
-This project uses **continuous deployment** using [Github Actions](https://github.com/features/actions) which is configured in the [./github/workflows](.github/workflows) directory.
+To suggest a resource or report a broken link, [open an issue](https://github.com/ftrotter-gov/npd_resources/issues/new) with the URL and a sentence about who would use it. See [COMMUNITY.md](COMMUNITY.md) for the core team and community guidelines.
 
-Pull-requests are merged to `main` and the changes are immediately deployed to the development environment. Releases are created to push changes to production.
--->
+### Repository structure
+
+This README highlights common starting points. [resources.md](resources.md) contains the full index. [CONTRIBUTING.md](CONTRIBUTING.md) covers [local development](CONTRIBUTING.md#building-the-project), the [branching model](CONTRIBUTING.md#workflow-and-branching), and [coding style and linters](CONTRIBUTING.md#coding-style-and-linters). [code.json](code.json) contains the CMS project metadata.
+
+### Glossary
+
+- **FHIR** stands for Fast Healthcare Interoperability Resources, HL7's standard for exchanging healthcare data.
+- **NPD** is the CMS directory. **NDH** is the HL7 implementation guide.
+- **NPI** stands for National Provider Identifier. **FPI** stands for Federated Payer Identifier.
 
 ## Policies
 
 ### Open Source Policy
 
-We adhere to the [CMS Open Source Policy](https://github.com/CMSGov/cms-open-source-policy). If you have any questions, just [shoot us an email](mailto:opensource@cms.hhs.gov).
+We follow the [CMS Open Source Policy](https://github.com/CMSgov/cms-open-source-policy). Send questions to [opensource@cms.hhs.gov](mailto:opensource@cms.hhs.gov).
 
 ### Security and Responsible Disclosure Policy
 
-_Submit a vulnerability:_ Vulnerability reports can be submitted through [Bugcrowd](https://bugcrowd.com/cms-vdp). Reports may be submitted anonymously. If you share contact information, we will acknowledge receipt of your report within 3 business days.
+Report vulnerabilities privately through [Bugcrowd](https://bugcrowd.com/cms-vdp). See [SECURITY.md](SECURITY.md) for details.
 
 ### Software Bill of Materials (SBOM)
 
-A Software Bill of Materials (SBOM) is a formal record containing the details and supply chain relationships of various components used in building software.
-
-In the spirit of [Executive Order 14028 - Improving the Nation's Cyber Security](https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/information-technology-category/it-security/executive-order-14028), a SBOM for this repository is provided here: https://github.com/{{ cookiecutter.project_org }}/{{ cookiecutter.project_repo_name }}/network/dependencies.
-
-For more information and resources about SBOMs, visit: https://www.cisa.gov/sbom.
+This index has no runtime dependencies. The [GitHub dependency graph](https://github.com/ftrotter-gov/npd_resources/network/dependencies) covers this repository. Each linked project manages its own dependencies.
 
 ## Public domain
 
 This project is in the public domain within the United States, and copyright and related rights in the work worldwide are waived through the [CC0 1.0 Universal public domain dedication](https://creativecommons.org/publicdomain/zero/1.0/) as indicated in [LICENSE](LICENSE).
 
-All contributions to this project will be released under the CC0 dedication. By submitting a pull request or issue, you are agreeing to comply with this waiver of copyright interest.
+All contributions to this project will be released under the CC0 dedication. By submitting a pull request or issue, you are agreeing to comply with this waiver of copyright interest. Linked resources retain their own licenses.
