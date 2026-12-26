@@ -1,4 +1,4 @@
-# National Provider Directory (NPD) Resources
+# National Provider Directory (NPD) Developer Resources
 
 The Centers for Medicare & Medicaid Services (CMS) publishes the NPD at **[directory.cms.gov](https://directory.cms.gov/)**.
 
