@@ -1,29 +1,29 @@
-# National Provider Directory Resources
+# National Provider Directory (NPD) Resources
 
-An index of standards, tools, tutorials, and documentation for people who use or build on the National Provider Directory (NPD).
+The Centers for Medicare & Medicaid Services (CMS) publishes the NPD at **[directory.cms.gov](https://directory.cms.gov/)**.
 
 ## About the Project
 
-The Centers for Medicare & Medicaid Services (CMS) publishes the [National Provider Directory](https://directory.cms.gov/). Use this index to find a provider, query the directory, or check the data you download. It also tracks the code sets and standards the NPD plans to follow.
+Use this index to find a provider, query the NPD from an application, or check the data you download. It brings together NPD documentation, tutorials, testing tools, and the code sets and standards the NPD plans to follow.
 
 The NPD developer documentation describes what the live API supports. We label proposals and list independent projects separately.
 
 ## Documentation Index
 
-[Browse the full resource index](resources.md) for the repository table, data sources, testing tools, and December 2026 NPD Connectathon references.
+See [Developer Resources](resources.md) for the repository table, data sources, testing tools, and December 2026 NPD Connectathon references.
 
 ### NPD resources
 
 | What do you need to do? | Where to start |
 | --- | --- |
-| Look up one provider or organization by name or NPI | [Search the directory](https://directory.cms.gov/search) |
-| Query the directory from an application | [NPD FHIR API developer documentation](https://directory.cms.gov/developers) |
-| Analyze the full dataset | [NPD bulk downloads](https://directory.cms.gov/downloads) |
+| Look up one provider or organization by name or NPI | [Search the NPD](https://directory.cms.gov/search) |
+| Query the NPD from an application | [NPD FHIR API developer documentation](https://directory.cms.gov/developers) |
+| Analyze the full NPD dataset | [NPD bulk downloads](https://directory.cms.gov/downloads) |
 
 ### Project documentation
 
 - [CMS Payer Endpoint Seed](https://github.com/ftrotter-gov/CMSPayerEndpointSeed) explains how payer files connect health plans to their endpoints.
-- The [NPD Endpoint Feedback API proposal](https://github.com/ftrotter-gov/NPD_EndpointFeedbackAPI) describes how to report what happened when you tried to use a directory endpoint.
+- The [NPD Endpoint Feedback API proposal](https://github.com/ftrotter-gov/NPD_EndpointFeedbackAPI) describes how to report the outcome of a connection to an endpoint listed in the NPD.
 
 ### Code sets and standards
 
@@ -39,7 +39,7 @@ The NPD developer documentation describes what the live API supports. We label p
 
 ### Testing tools
 
-- [NPD Data Expectations](https://github.com/ftrotter-gov/npd_data_expectations) checks directory data for problems such as duplicate NPIs or missing practitioner names.
+- [NPD Data Expectations](https://github.com/ftrotter-gov/npd_data_expectations) checks NPD data for problems such as duplicate NPIs or missing practitioner names.
 - [HL7 FHIR Validator](https://validator.fhir.org/) checks a sample resource against a FHIR version and selected profiles.
 
 ### Tutorials
@@ -56,7 +56,7 @@ The NPD developer documentation describes what the live API supports. We label p
 
 | Goal | What it means for the index |
 | --- | --- |
-| Project vision | A reader can trace a code in a directory record to its definition, find the specification, and choose a test. |
+| Project vision | A reader can trace a code in an NPD record to its definition, find the specification, and choose a test. |
 | Project mission | Give readers a direct link and explain which question each resource answers. |
 | Agency mission | Support the [CMS Health Technology Ecosystem](https://www.cms.gov/initiatives/health-technology-ecosystem/overview) by helping developers connect healthcare systems. |
 | Team mission | Keep links current and distinguish live services from proposals and independent projects. |
@@ -67,12 +67,12 @@ To suggest a resource or report a broken link, [open an issue](https://github.co
 
 ### Repository structure
 
-This README highlights common starting points. [resources.md](resources.md) contains the full index. [CONTRIBUTING.md](CONTRIBUTING.md) covers [local development](CONTRIBUTING.md#building-the-project), the [branching model](CONTRIBUTING.md#workflow-and-branching), and [coding style and linters](CONTRIBUTING.md#coding-style-and-linters). [code.json](code.json) contains the CMS project metadata.
+This README highlights common starting points. For the full index, see [Developer Resources](resources.md). [CONTRIBUTING.md](CONTRIBUTING.md) covers [local development](CONTRIBUTING.md#building-the-project), the [branching model](CONTRIBUTING.md#workflow-and-branching), and [coding style and linters](CONTRIBUTING.md#coding-style-and-linters). [code.json](code.json) contains the CMS project metadata.
 
 ### Glossary
 
 - **FHIR** stands for Fast Healthcare Interoperability Resources, HL7's standard for exchanging healthcare data.
-- **NPD** is the CMS directory. **NDH** is the HL7 implementation guide.
+- The **NPD** is the CMS service at [directory.cms.gov](https://directory.cms.gov/). **NDH** is the HL7 implementation guide.
 - **NPI** stands for National Provider Identifier. **FPI** stands for Federated Payer Identifier.
 
 ## Policies
